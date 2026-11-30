@@ -263,6 +263,7 @@ function renderWords(items) {
 
         const card = document.createElement('div');
         card.className = 'word-card';
+        card.dataset.era = w.era || (w.trend_status === 'SOUL' ? 'soul' : 'shorts');
         card.id = `card-${w.id}`;
         card.innerHTML = `
           <div class="word-header">

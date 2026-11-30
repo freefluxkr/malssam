@@ -19,6 +19,7 @@
   <!-- 🎨 모듈화 CSS: 말쌈 디자인 시스템 & 3D 상황극 스타일 -->
   <link rel="stylesheet" href="css/style.css?v=20261126_v2">
   <link rel="stylesheet" href="css/roleplay.css">
+  <link rel="stylesheet" href="css/malssam_theme7.css?v=20261130">
 
   <!-- 포트원 (PortOne v2 브라우저 SDK) -->
   <script src="https://cdn.portone.io/v2/browser-sdk.js"></script>
@@ -93,7 +94,7 @@
     };
   </script>
 </head>
-<body>
+<body class="t7-malssam-ko">
 <!-- 유네스코 세종대왕 상단 헌정 배너 -->
   <div class="unesco-heritage-banner">
     <span class="unesco-badge">UNESCO MEMORY OF THE WORLD</span>
@@ -111,12 +112,12 @@
 
       <nav class="global-lang-group" title="글로벌 현지화 전용 에디션">
         <span class="lang-tag">GLOBAL:</span>
-        <a href="#" class="lang-pill active">🇰🇷 KR</a>
-        <a href="global/en.html" class="lang-pill" title="English Edition">🇺🇸 EN</a>
-        <a href="global/ja.html" class="lang-pill" title="Japanese Edition">🇯🇵 JA</a>
-        <a href="global/fr.html" class="lang-pill" title="French Edition">🇫🇷 FR</a>
-        <a href="global/id.html" class="lang-pill" title="Indonesian Edition">🇮🇩 ID</a>
-        <a href="global/es.html" class="lang-pill" title="Spanish Edition">🇪🇸 ES</a>
+        <a href="/" class="lang-pill active">🇰🇷 KR</a>
+        <a href="/global/en" class="lang-pill" title="English Edition">🇺🇸 EN</a>
+        <a href="/global/ja" class="lang-pill" title="Japanese Edition">🇯🇵 JA</a>
+        <a href="/global/es" class="lang-pill" title="Spanish Edition">🇪🇸 ES</a>
+        <a href="/global/id" class="lang-pill" title="Indonesian Edition">🇮🇩 ID</a>
+        <a href="/global/vi" class="lang-pill" title="Vietnamese Edition">🇻🇳 VI</a>
       </nav>
 
       <div class="header-actions">
@@ -266,7 +267,7 @@
           <button type="button" class="btn-koffice-launch" onclick="openKOfficeTab()">
             <span>🔥 지금 바로 체험하기 →</span>
           </button>
-          <a href="k_office_lab.html" class="btn-koffice-standalone">↗ 전용 페이지</a>
+          <a href="/k_office_lab" class="btn-koffice-standalone">↗ 전용 페이지</a>
         </div>
       </div>
     </div>
@@ -367,8 +368,8 @@
   <!-- 선택된 시대 설명 바 -->
   <div class="era-info-box" id="eraInfoBox">
     <div class="era-info-content" id="eraInfoContent">
-      <span>✨ <strong>전체 100선 아카이브</strong>: 1990년대 PC통신부터 2026년 최신 영포티·영ㅋㅋ 밈까지 전 시대를 한눈에 탐색합니다.</span>
-      <span style="color:#facc15; font-weight:800; font-size:0.75rem;">총 318개 표제어 수록</span>
+      <span>✨ <strong>전체 아카이브</strong>: 1990년대 PC통신부터 2026년 최신 영포티·영ㅋㅋ 밈, K-정서까지 전 시대를 한눈에 탐색합니다.</span>
+      <span style="color:#E05B09; font-weight:800; font-size:0.75rem;">총 733개 표제어 수록</span>
     </div>
   </div>
 
@@ -830,5 +831,6 @@
 
   <!-- 3. 메인 앱 초기화 모듈 -->
   <script src="js/app.js?v=20261126_v1"></script>
+  <script src="https://dmdg-live.com/assets/dmdg_common.js" defer></script>
 </body>
 </html>

@@ -2,6 +2,8 @@
   "hosting": {
     "site": "dmdg-malssam",
     "public": ".",
+    "cleanUrls": true,
+    "trailingSlash": false,
     "ignore": [
       "firebase.json",
       ".firebaserc",
@@ -10,6 +12,18 @@
       "scripts/**",
       "*.md",
       "index_monolithic_backup.html"
+    ],
+    "redirects": [
+      {
+        "source": "/global/fr",
+        "destination": "/global/en",
+        "type": 302
+      },
+      {
+        "source": "/global/fr.html",
+        "destination": "/global/en",
+        "type": 302
+      }
     ],
     "headers": [
       {

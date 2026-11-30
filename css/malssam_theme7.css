@@ -1,0 +1,948 @@
+/* ============================================================================
+   말쌈관 (MALSSAM) 통합 Theme 7 디자인 시스템
+   Reference: career_cross_audit.html
+   Deep Indigo (#1D2863) · Jade Teal (#0D7A6F) · Sunset Orange (#E05B09)
+   + Violet (#6D28D9) · Crimson (#DC2626) on Light Stage (#F3F6FA)
+   Applies to: index.html (t7-malssam-ko), global/* (t7-malssam-global), k_office_lab (t7-koffice)
+   ============================================================================ */
+:root {
+  --m7-stage: #F3F6FA;
+  --m7-card: #FFFFFF;
+  --m7-alt: #F8FAFC;
+  --m7-border: #DFE6EE;
+  --m7-ink: #0F172A;
+  --m7-sub: #334155;
+  --m7-muted: #64748B;
+
+  --m7-indigo: #1D2863;
+  --m7-indigo-bg: #EEF2FF;
+  --m7-indigo-border: #C7D2FE;
+
+  --m7-jade: #0D7A6F;
+  --m7-jade-bg: #ECFBF6;
+  --m7-jade-border: #99E2D4;
+
+  --m7-sunset: #E05B09;
+  --m7-sunset-bright: #F06E28;
+  --m7-sunset-bg: #FFF7ED;
+  --m7-sunset-border: #FDBA74;
+  --m7-sunset-ink: #9A3412;
+
+  --m7-violet: #6D28D9;
+  --m7-violet-bg: #F5F3FF;
+  --m7-violet-border: #DDD6FE;
+
+  --m7-crimson: #DC2626;
+  --m7-crimson-bg: #FEF2F2;
+  --m7-crimson-border: #FECACA;
+}
+
+/* ── Global Reset for Standalone Multilingual Pages ────────────────────── */
+body.t7-malssam-global {
+  margin: 0;
+  padding: 0;
+  font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--m7-stage);
+  color: var(--m7-ink);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+body.t7-malssam-global *, body.t7-malssam-global *::before, body.t7-malssam-global *::after {
+  box-sizing: border-box;
+}
+
+/* ── 1. Shared Stage, Banner & Sticky Light Header (KO + Global) ────────── */
+body.t7-malssam-ko,
+body.t7-malssam-global {
+  --bg-dark: #F3F6FA;
+  --card-bg: #FFFFFF;
+  --card-border: #DFE6EE;
+  --text-main: #0F172A;
+  --text-muted: #475569;
+  background: var(--m7-stage) !important;
+  color: var(--m7-ink) !important;
+}
+
+.unesco-heritage-banner {
+  background: linear-gradient(90deg, #1D2863 0%, #273680 65%, #163C5B 100%) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16) !important;
+  color: #E2E8F0 !important;
+  padding: 7px 14px;
+  font-size: 0.74rem;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.unesco-badge {
+  background: rgba(255, 255, 255, 0.16) !important;
+  color: #FFE4C4 !important;
+  border: 1px solid rgba(255, 255, 255, 0.34) !important;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 0.68rem;
+  white-space: nowrap;
+}
+
+body.t7-malssam-ko header,
+body.t7-malssam-global header {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border-bottom: 1px solid var(--m7-border) !important;
+  box-shadow: 0 4px 14px rgba(29, 40, 99, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 10px 16px;
+}
+body.t7-malssam-global .header-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+body.t7-malssam-ko .header-inner { max-width: 1040px; }
+
+body.t7-malssam-ko .brand,
+body.t7-malssam-global .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--m7-indigo) !important;
+}
+body.t7-malssam-ko .brand-title,
+body.t7-malssam-global .brand-title {
+  background: none !important;
+  -webkit-text-fill-color: var(--m7-indigo) !important;
+  color: var(--m7-indigo) !important;
+  font-size: 1.22rem;
+  font-weight: 900;
+  white-space: nowrap !important;
+}
+body.t7-malssam-ko .brand-sub,
+body.t7-malssam-global .brand-sub {
+  color: var(--m7-muted) !important;
+  -webkit-text-fill-color: var(--m7-muted) !important;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+body.t7-malssam-ko .fb-live-badge,
+body.t7-malssam-global .fb-live-badge {
+  background: var(--m7-jade-bg) !important;
+  color: var(--m7-jade) !important;
+  border: 1px solid var(--m7-jade-border) !important;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+body.t7-malssam-ko .global-lang-group,
+body.t7-malssam-global .global-lang-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  background: #F1F5F9 !important;
+  border: 1px solid var(--m7-border) !important;
+  border-radius: 999px;
+  padding: 3px 6px;
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+body.t7-malssam-ko .lang-tag,
+body.t7-malssam-global .lang-tag {
+  font-size: 0.68rem;
+  color: var(--m7-muted) !important;
+  font-weight: 800;
+  margin: 0 4px;
+}
+body.t7-malssam-ko .lang-pill,
+body.t7-malssam-global .lang-pill {
+  color: var(--m7-sub) !important;
+  text-decoration: none;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: all 0.16s ease;
+}
+body.t7-malssam-ko .lang-pill:hover,
+body.t7-malssam-global .lang-pill:hover {
+  background: var(--m7-indigo-bg) !important;
+  color: var(--m7-indigo) !important;
+}
+body.t7-malssam-ko .lang-pill.active,
+body.t7-malssam-global .lang-pill.active {
+  background: var(--m7-indigo) !important;
+  color: #FFFFFF !important;
+}
+
+body.t7-malssam-ko .header-actions,
+body.t7-malssam-global .header-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+body.t7-malssam-ko .btn-koffice-nav,
+body.t7-malssam-global .btn-koffice-nav {
+  background: var(--m7-jade) !important;
+  color: #FFFFFF !important;
+  border: 1px solid var(--m7-jade) !important;
+  border-radius: 9px;
+  height: 32px;
+  padding: 0 11px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+body.t7-malssam-ko .btn-kakao-request {
+  background: var(--m7-crimson-bg) !important;
+  color: var(--m7-crimson) !important;
+  border: 1px solid var(--m7-crimson-border) !important;
+}
+body.t7-malssam-ko .btn-add {
+  background: var(--m7-sunset-bright) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 4px 12px rgba(240, 110, 40, 0.25) !important;
+}
+
+/* ── 2. Hero Card (Deep Indigo) ─────────────────────────────────────────── */
+body.t7-malssam-ko .hero-section,
+body.t7-malssam-global .hero-section {
+  max-width: 1040px;
+  width: calc(100% - 24px);
+  margin: 18px auto 16px !important;
+  padding: 26px 22px !important;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #1D2863 0%, #24337A 68%, #163C5B 100%) !important;
+  border: 1px solid #162052;
+  box-shadow: 0 12px 28px rgba(29, 40, 99, 0.22);
+  color: #FFFFFF !important;
+  text-align: center;
+}
+.hero-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.14) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  color: #FFE4C4 !important;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+body.t7-malssam-ko .hero-title,
+body.t7-malssam-global .hero-title {
+  color: #FFFFFF !important;
+  font-size: clamp(1.45rem, 2.8vw, 2.15rem);
+  font-weight: 900;
+  margin: 0 0 8px;
+}
+body.t7-malssam-ko .hero-title span,
+body.t7-malssam-global .hero-title span { color: #FFB26B !important; }
+body.t7-malssam-ko .hero-subtitle,
+body.t7-malssam-global .hero-subtitle {
+  color: #DCE4F7 !important;
+  font-size: 0.94rem;
+  margin: 0 auto 16px;
+  max-width: 720px;
+}
+body.t7-malssam-ko .search-box-wrapper,
+body.t7-malssam-global .search-box-wrapper {
+  position: relative;
+  max-width: 680px;
+  margin: 0 auto 12px;
+}
+body.t7-malssam-global .search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.95rem;
+}
+body.t7-malssam-ko .search-input,
+body.t7-malssam-global .search-input {
+  width: 100%;
+  background: #FFFFFF !important;
+  border: 2px solid rgba(255, 255, 255, 0.65) !important;
+  border-radius: 14px !important;
+  padding: 12px 16px 12px 40px !important;
+  color: var(--m7-ink) !important;
+  font-size: 0.94rem;
+  outline: none;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.16);
+}
+body.t7-malssam-ko .search-input::placeholder,
+body.t7-malssam-global .search-input::placeholder { color: var(--m7-muted) !important; }
+body.t7-malssam-ko .hot-tags,
+body.t7-malssam-global .hot-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+body.t7-malssam-ko .hot-tags-label,
+body.t7-malssam-global .hot-tags-label { color: #FFE4C4 !important; font-size: 0.78rem; font-weight: 700; }
+body.t7-malssam-ko .hot-tag,
+body.t7-malssam-global .hot-tag {
+  background: rgba(255, 255, 255, 0.14) !important;
+  border: 1px solid rgba(255, 255, 255, 0.28) !important;
+  color: #FFFFFF !important;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none;
+}
+body.t7-malssam-ko .hot-tag:hover,
+body.t7-malssam-global .hot-tag:hover { background: var(--m7-sunset-bright) !important; border-color: #FFFFFF !important; }
+
+.g-quiz-hero-btn {
+  margin-top: 14px;
+  background: var(--m7-sunset-bright);
+  color: #FFFFFF;
+  border: 1px solid #FDBA74;
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-size: 0.88rem;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(240, 110, 40, 0.35);
+}
+
+/* ── 3. Section Containers (Live Battle / Family Battle / K-Office) ─────── */
+body.t7-malssam-ko .live-battle-section { max-width: 1040px !important; width: 100% !important; margin: 0 auto 16px !important; padding: 0 12px !important; box-sizing: border-box !important; }
+body.t7-malssam-ko .live-battle-card {
+  background: var(--m7-sunset-bg) !important;
+  border: 2px solid var(--m7-sunset-border) !important;
+  border-radius: 18px !important;
+  color: var(--m7-ink) !important;
+  box-shadow: 0 6px 20px rgba(224, 91, 9, 0.08) !important;
+}
+body.t7-malssam-ko .live-battle-tag { color: var(--m7-sunset-ink) !important; font-weight: 900; }
+body.t7-malssam-ko .live-battle-q { color: var(--m7-indigo) !important; }
+body.t7-malssam-ko .live-battle-q span[style*="color:#facc15"] { color: var(--m7-sunset) !important; }
+body.t7-malssam-ko .live-battle-desc { color: var(--m7-sub) !important; }
+body.t7-malssam-ko .live-vote-btn {
+  background: #FFFFFF !important;
+  border: 1.5px solid var(--m7-border) !important;
+  color: var(--m7-ink) !important;
+}
+body.t7-malssam-ko .live-vote-title { color: var(--m7-ink) !important; }
+body.t7-malssam-ko .live-vote-pct { color: var(--m7-sub) !important; }
+body.t7-malssam-ko #liveVoteResultMsg { color: var(--m7-jade) !important; }
+
+body.t7-malssam-ko .battle-banner {
+  max-width: 1040px !important;
+  width: 100% !important;
+  margin: 0 auto 16px !important;
+  padding: 0 12px !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+body.t7-malssam-ko .battle-banner-inner,
+body.t7-malssam-global .battle-banner {
+  max-width: 1040px;
+  width: calc(100% - 24px);
+  margin: 0 auto 16px !important;
+  background: #FFFFFF !important;
+  border: 1.5px solid var(--m7-border) !important;
+  border-top: 5px solid var(--m7-indigo) !important;
+  border-radius: 20px !important;
+  padding: 20px 18px !important;
+  box-shadow: 0 6px 20px rgba(29, 40, 99, 0.06) !important;
+  box-sizing: border-box !important;
+}
+body.t7-malssam-ko .battle-banner-inner { width: 100% !important; margin: 0 !important; }
+body.t7-malssam-ko .battle-main-title { -webkit-text-fill-color: initial !important; }
+body.t7-malssam-ko .battle-main-title span {
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  -webkit-text-fill-color: var(--m7-sunset) !important;
+}
+body.t7-malssam-ko .battle-subbadge,
+body.t7-malssam-global .battle-subbadge {
+  display: inline-block;
+  background: var(--m7-indigo-bg) !important;
+  color: var(--m7-indigo) !important;
+  border: 1px solid var(--m7-indigo-border) !important;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+body.t7-malssam-ko .battle-main-title,
+body.t7-malssam-global .battle-main-title { color: var(--m7-indigo) !important; margin: 6px 0 4px; font-weight: 900; }
+body.t7-malssam-ko .battle-main-title span,
+body.t7-malssam-global .battle-main-title span { color: var(--m7-sunset) !important; }
+body.t7-malssam-ko .battle-subtext,
+body.t7-malssam-global .battle-subtext { color: var(--m7-sub) !important; font-size: 0.88rem; }
+
+body.t7-malssam-global .battle-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+body.t7-malssam-ko .battle-card,
+body.t7-malssam-global .battle-card {
+  background: var(--m7-alt) !important;
+  border: 1.5px solid var(--m7-border) !important;
+  border-top: 5px solid var(--m7-sunset) !important;
+  border-radius: 16px;
+  padding: 16px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+}
+body.t7-malssam-ko .battle-card.mode-retro,
+body.t7-malssam-global .battle-card.mode-retro { border-top-color: var(--m7-indigo) !important; }
+body.t7-malssam-ko .battle-card-badge,
+body.t7-malssam-global .battle-card-badge {
+  background: var(--m7-indigo-bg) !important;
+  color: var(--m7-indigo) !important;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+body.t7-malssam-ko .battle-card-title,
+body.t7-malssam-global .battle-card-title { color: var(--m7-ink) !important; font-size: 1rem; font-weight: 800; margin: 4px 0; }
+body.t7-malssam-ko .battle-card-desc,
+body.t7-malssam-global .battle-card-desc { color: var(--m7-sub) !important; font-size: 0.84rem; margin: 0; }
+body.t7-malssam-ko .btn-battle-action,
+body.t7-malssam-global .btn-battle-action {
+  background: var(--m7-sunset-bright) !important;
+  color: #FFFFFF !important;
+  border: none !important;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-weight: 800;
+  font-size: 0.84rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+body.t7-malssam-ko .battle-card.mode-retro .btn-battle-action,
+body.t7-malssam-global .battle-card.mode-retro .btn-battle-action { background: var(--m7-indigo) !important; }
+
+/* K-Office Survival Lab Promo Card (Jade Teal Pastel) */
+body.t7-malssam-ko .koffice-promo-card,
+body.t7-malssam-global .koffice-promo-card {
+  background: var(--m7-jade-bg) !important;
+  border: 2px solid var(--m7-jade) !important;
+  border-radius: 16px !important;
+  padding: 16px 18px !important;
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+body.t7-malssam-ko .koffice-promo-pill,
+body.t7-malssam-global .koffice-promo-pill {
+  background: var(--m7-jade) !important;
+  color: #FFFFFF !important;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+body.t7-malssam-ko .koffice-promo-book,
+body.t7-malssam-global .koffice-promo-book {
+  background: #FFFFFF !important;
+  color: var(--m7-jade) !important;
+  border: 1px solid var(--m7-jade-border) !important;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+body.t7-malssam-ko .koffice-promo-title,
+body.t7-malssam-global .koffice-promo-title { color: var(--m7-indigo) !important; font-weight: 900; margin: 6px 0 4px; }
+body.t7-malssam-ko .koffice-promo-desc,
+body.t7-malssam-global .koffice-promo-desc { color: var(--m7-sub) !important; font-size: 0.85rem; margin: 0; }
+body.t7-malssam-ko .btn-koffice-launch,
+body.t7-malssam-global .btn-koffice-launch {
+  background: var(--m7-jade) !important;
+  color: #FFFFFF !important;
+  border: none !important;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 800;
+  font-size: 0.84rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+body.t7-malssam-ko .btn-koffice-standalone {
+  background: #FFFFFF !important;
+  color: var(--m7-indigo) !important;
+  border: 1.5px solid var(--m7-indigo) !important;
+}
+
+/* ── 4. Era Switcher Tabs (5-Color Coding) ──────────────────────────────── */
+body.t7-malssam-ko .era-switcher-section,
+body.t7-malssam-global .era-switcher-section {
+  max-width: 1040px !important;
+  width: 100% !important;
+  margin: 0 auto 14px !important;
+  padding: 0 12px !important;
+  box-sizing: border-box !important;
+}
+body.t7-malssam-ko .era-tabs-container,
+body.t7-malssam-global .era-tabs-container {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  justify-content: center !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+body.t7-malssam-ko .era-tab-btn,
+body.t7-malssam-ko .era-tabs-container #tabSoulBtn,
+body.t7-malssam-ko .era-tabs-container #tabKakaoBtn,
+body.t7-malssam-ko .era-tabs-container #tabKofficeBtn,
+body.t7-malssam-global .era-tab-btn {
+  background: #FFFFFF !important;
+  border: 1.5px solid var(--m7-border) !important;
+  border-radius: 14px !important;
+  padding: 10px 14px !important;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  width: auto !important;
+  min-width: 132px;
+  flex: 1 1 132px;
+  max-width: 210px;
+  animation: none !important;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04) !important;
+  transition: all 0.18s ease;
+}
+body.t7-malssam-ko .era-tabs-container #tabSoulBtn { border-top: 4px solid var(--m7-violet) !important; }
+body.t7-malssam-ko .era-tabs-container #tabKakaoBtn { border-top: 4px solid var(--m7-crimson) !important; }
+body.t7-malssam-ko .era-tabs-container #tabKofficeBtn { border-top: 4px solid var(--m7-jade) !important; }
+
+body.t7-malssam-ko .era-info-box { max-width: 1040px !important; width: 100% !important; padding: 0 12px !important; }
+body.t7-malssam-ko .era-info-content {
+  background: #FFFFFF !important;
+  border: 1.5px solid var(--m7-indigo-border) !important;
+  color: var(--m7-sub) !important;
+  box-shadow: 0 3px 12px rgba(29, 40, 99, 0.04);
+}
+body.t7-malssam-ko .era-info-content strong { color: var(--m7-indigo) !important; }
+body.t7-malssam-ko .container { max-width: 1040px !important; width: 100% !important; padding: 0 12px 48px !important; }
+body.t7-malssam-ko .feed-header { border-bottom-color: var(--m7-border) !important; }
+body.t7-malssam-ko .feed-title { color: var(--m7-indigo) !important; }
+body.t7-malssam-ko .feed-count-badge { background: var(--m7-indigo-bg) !important; color: var(--m7-indigo) !important; border: 1px solid var(--m7-indigo-border) !important; }
+body.t7-malssam-ko .filter-tab { color: var(--m7-sub) !important; }
+body.t7-malssam-ko .filter-tab.active { background: var(--m7-indigo) !important; color: #FFFFFF !important; }
+body.t7-malssam-ko .era-tab-btn .era-main,
+body.t7-malssam-global .era-tab-btn .era-main { color: var(--m7-ink) !important; font-weight: 800; font-size: 0.86rem; }
+body.t7-malssam-ko .era-tab-btn .era-sub,
+body.t7-malssam-global .era-tab-btn .era-sub { color: var(--m7-muted) !important; font-size: 0.72rem; font-weight: 600; }
+
+body.t7-malssam-ko .era-tab-btn.active,
+body.t7-malssam-global .era-tab-btn.active {
+  background: var(--m7-indigo) !important;
+  border-color: var(--m7-indigo) !important;
+  box-shadow: 0 6px 16px rgba(29, 40, 99, 0.24) !important;
+}
+body.t7-malssam-ko .era-tab-btn.active .era-main,
+body.t7-malssam-ko .era-tab-btn.active .era-sub,
+body.t7-malssam-global .era-tab-btn.active .era-main,
+body.t7-malssam-global .era-tab-btn.active .era-sub { color: #FFFFFF !important; }
+body.t7-malssam-ko #tabLatteBtn.active,
+body.t7-malssam-global .era-tab-btn[data-era="latte"].active { background: var(--m7-sunset) !important; border-color: var(--m7-sunset) !important; }
+body.t7-malssam-ko #tabSmartBtn.active,
+body.t7-malssam-global .era-tab-btn[data-era="smartphone"].active { background: var(--m7-jade) !important; border-color: var(--m7-jade) !important; }
+body.t7-malssam-ko #tabSoulBtn.active,
+body.t7-malssam-ko .era-tabs-container #tabSoulBtn.active,
+body.t7-malssam-global .era-tab-btn[data-era="soul"].active { background: var(--m7-violet) !important; border-color: var(--m7-violet) !important; }
+body.t7-malssam-ko #tabKakaoBtn.active,
+body.t7-malssam-ko .era-tabs-container #tabKakaoBtn.active { background: var(--m7-crimson) !important; border-color: var(--m7-crimson) !important; }
+body.t7-malssam-ko #tabKofficeBtn.active,
+body.t7-malssam-ko .era-tabs-container #tabKofficeBtn.active { background: var(--m7-jade) !important; border-color: var(--m7-jade) !important; }
+
+/* ── 5. Word Cards Grid (KO + Global Theme 7 Color Coding) ──────────────── */
+body.t7-malssam-global .feed-container {
+  max-width: 1040px;
+  width: 100%;
+  margin: 0 auto 56px;
+  padding: 0 12px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
+  gap: 16px;
+}
+body.t7-malssam-ko .word-card,
+body.t7-malssam-global .word-card {
+  --e-accent: var(--m7-indigo);
+  --e-tint: var(--m7-indigo-bg);
+  --e-border: var(--m7-indigo-border);
+  background: #FFFFFF !important;
+  border: 1px solid var(--m7-border) !important;
+  border-top: 5px solid var(--e-accent) !important;
+  border-radius: 18px !important;
+  padding: 18px !important;
+  box-shadow: 0 4px 16px rgba(29, 40, 99, 0.06) !important;
+  color: var(--m7-ink) !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+}
+.word-card[data-era="latte"]      { --e-accent: var(--m7-sunset); --e-tint: var(--m7-sunset-bg); --e-border: var(--m7-sunset-border); }
+.word-card[data-era="smartphone"] { --e-accent: var(--m7-jade);   --e-tint: var(--m7-jade-bg);   --e-border: var(--m7-jade-border); }
+.word-card[data-era="shorts"]     { --e-accent: var(--m7-indigo); --e-tint: var(--m7-indigo-bg); --e-border: var(--m7-indigo-border); }
+.word-card[data-era="soul"]       { --e-accent: var(--m7-violet); --e-tint: var(--m7-violet-bg); --e-border: var(--m7-violet-border); }
+
+body.t7-malssam-ko .word-title,
+body.t7-malssam-global .word-title { color: var(--m7-ink) !important; font-size: 1.32rem; font-weight: 900; margin: 0; }
+body.t7-malssam-ko .word-pron,
+body.t7-malssam-global .word-pron { color: var(--e-accent) !important; font-size: 0.85rem; font-weight: 700; }
+body.t7-malssam-ko .word-pos,
+body.t7-malssam-global .word-pos {
+  background: #F1F5F9 !important;
+  color: var(--m7-sub) !important;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 6px;
+}
+body.t7-malssam-ko .word-desc,
+body.t7-malssam-ko .word-definition,
+body.t7-malssam-global .word-desc { color: var(--m7-ink) !important; font-size: 0.96rem; margin: 0; line-height: 1.65; }
+body.t7-malssam-ko .word-example-box {
+  background: #F8FAFC !important;
+  border: 1px solid #E2E8F0 !important;
+  border-left: 4px solid var(--e-accent) !important;
+  color: var(--m7-sub) !important;
+  border-radius: 0 10px 10px 0 !important;
+}
+body.t7-malssam-ko .word-ai-dna {
+  background: #F1F5F9 !important;
+  border: 1px solid #CBD5E1 !important;
+  color: var(--m7-sub) !important;
+}
+body.t7-malssam-ko .word-ai-dna span strong { color: var(--m7-ink) !important; }
+body.t7-malssam-ko .word-en-box {
+  background: var(--m7-violet-bg) !important;
+  border: 1.5px solid var(--m7-violet-border) !important;
+  color: var(--m7-ink) !important;
+}
+body.t7-malssam-ko .word-en-box span[style*="#c084fc"] { color: var(--m7-violet) !important; }
+body.t7-malssam-ko .word-en-box span[style*="#f472b6"] { background: #FCE7F3 !important; color: #9D174D !important; }
+body.t7-malssam-ko .word-en-box div[style*="#f8fafc"] { color: var(--m7-indigo) !important; }
+body.t7-malssam-ko .word-en-box div[style*="#d8b4fe"] { color: var(--m7-sub) !important; }
+body.t7-malssam-ko .word-en-box div[style*="#cbd5e1"] { color: var(--m7-muted) !important; border-top-color: var(--m7-violet-border) !important; }
+body.t7-malssam-ko .word-footer { border-top-color: var(--m7-border) !important; }
+body.t7-malssam-ko .btn-vote { background: #F8FAFC !important; border-color: var(--m7-border) !important; color: var(--m7-sub) !important; }
+body.t7-malssam-ko .btn-share { color: var(--m7-indigo) !important; font-weight: 700; }
+body.t7-malssam-ko .word-phonetic-badge { color: var(--m7-sub) !important; }
+body.t7-malssam-ko .word-origin,
+body.t7-malssam-ko .word-examples {
+  background: var(--e-tint) !important;
+  border: 1px solid var(--e-border) !important;
+  color: var(--m7-ink) !important;
+}
+body.t7-malssam-ko .tag-pill,
+body.t7-malssam-ko .tag-item,
+body.t7-malssam-global .tag-pill {
+  background: #F8FAFC !important;
+  border: 1px solid #E2E8F0 !important;
+  color: var(--m7-sub) !important;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+body.t7-malssam-global .card-meta-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: var(--e-tint);
+  border: 1px solid var(--e-border);
+}
+body.t7-malssam-global .era-pill {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--e-accent);
+}
+body.t7-malssam-global .trend-pill {
+  font-size: 0.7rem;
+  font-weight: 800;
+  background: var(--e-accent);
+  color: #FFFFFF;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+body.t7-malssam-global .card-head-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+body.t7-malssam-global .word-submeta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 2px; }
+body.t7-malssam-global .btn-tts-mini {
+  background: var(--e-tint);
+  border: 1px solid var(--e-border);
+  color: var(--e-accent);
+  border-radius: 10px;
+  width: 36px;
+  height: 36px;
+  font-size: 1rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+body.t7-malssam-global .g-slang-quote {
+  font-size: 1.04rem;
+  font-weight: 900;
+  color: var(--m7-indigo);
+  background: var(--e-tint);
+  border-left: 4px solid var(--e-accent);
+  padding: 8px 12px;
+  border-radius: 0 10px 10px 0;
+}
+body.t7-malssam-global .g-example-box {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  padding: 9px 11px;
+  font-size: 0.84rem;
+  color: var(--m7-sub);
+}
+body.t7-malssam-global .word-tags { display: flex; flex-wrap: wrap; gap: 5px; }
+body.t7-malssam-global .card-footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid var(--m7-border);
+  gap: 8px;
+}
+body.t7-malssam-global .btn-vote-like,
+body.t7-malssam-global .action-btn-sm {
+  background: #F8FAFC;
+  border: 1px solid var(--m7-border);
+  color: var(--m7-sub);
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+body.t7-malssam-global .btn-vote-like.active {
+  background: var(--m7-sunset-bg);
+  border-color: var(--m7-sunset);
+  color: var(--m7-sunset);
+}
+body.t7-malssam-global .card-footer-actions { display: flex; gap: 6px; }
+body.t7-malssam-global .empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px 20px;
+  background: #FFFFFF;
+  border: 1px solid var(--m7-border);
+  border-radius: 16px;
+  color: var(--m7-sub);
+  font-weight: 700;
+}
+
+/* Global Quiz Modal */
+body.t7-malssam-global .quiz-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.58);
+  backdrop-filter: blur(5px);
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+body.t7-malssam-global .quiz-modal.active { display: flex; }
+body.t7-malssam-global .quiz-card {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  background: #FFFFFF;
+  border: 2px solid var(--m7-indigo);
+  border-radius: 20px;
+  padding: 26px 22px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.28);
+  color: var(--m7-ink);
+}
+body.t7-malssam-global .quiz-close-x {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: #F1F5F9;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-weight: 900;
+  cursor: pointer;
+}
+body.t7-malssam-global .quiz-progress-bar { height: 7px; background: #E2E8F0; border-radius: 999px; overflow: hidden; margin-bottom: 12px; }
+body.t7-malssam-global .quiz-progress-fill { height: 100%; background: linear-gradient(90deg, var(--m7-indigo), var(--m7-jade)); width: 20%; }
+body.t7-malssam-global .quiz-step { font-size: 0.76rem; font-weight: 800; color: var(--m7-jade); margin-bottom: 6px; }
+body.t7-malssam-global .quiz-question { font-size: 1.05rem; font-weight: 800; color: var(--m7-indigo); margin-bottom: 14px; }
+body.t7-malssam-global .quiz-options { display: flex; flex-direction: column; gap: 8px; }
+body.t7-malssam-global .quiz-opt-btn {
+  text-align: left;
+  background: #F8FAFC;
+  border: 1.5px solid var(--m7-border);
+  border-radius: 12px;
+  padding: 11px 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--m7-ink);
+  cursor: pointer;
+}
+body.t7-malssam-global .quiz-opt-btn:hover { background: var(--m7-indigo-bg); border-color: var(--m7-indigo); }
+body.t7-malssam-global .quiz-result-view { text-align: center; }
+body.t7-malssam-global .result-score { font-size: 2.2rem; font-weight: 900; color: var(--m7-indigo); }
+body.t7-malssam-global .result-grade { font-size: 1.1rem; font-weight: 800; color: var(--m7-sunset); margin: 6px 0; }
+body.t7-malssam-global .result-desc { color: var(--m7-sub); font-size: 0.9rem; }
+body.t7-malssam-global .toast {
+  display: none;
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--m7-indigo);
+  color: #FFFFFF;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  z-index: 3000;
+}
+
+/* KO Modals & Sub-sections Light Readability */
+body.t7-malssam-ko .soul-subcat-section {
+  background: var(--m7-violet-bg) !important;
+  border: 1.5px solid var(--m7-violet-border) !important;
+  color: var(--m7-ink) !important;
+}
+body.t7-malssam-ko .soul-search-input { background: #FFFFFF !important; color: var(--m7-ink) !important; border-color: var(--m7-violet-border) !important; }
+body.t7-malssam-ko .kakao-card { background: #FFFFFF !important; border: 1.5px solid var(--m7-crimson-border) !important; border-top: 4px solid var(--m7-crimson) !important; color: var(--m7-ink) !important; }
+body.t7-malssam-ko .modal-card { background: #FFFFFF !important; border: 2px solid var(--m7-indigo) !important; color: var(--m7-ink) !important; }
+body.t7-malssam-ko .modal-title { color: var(--m7-indigo) !important; }
+body.t7-malssam-ko .modal-desc { color: var(--m7-sub) !important; }
+body.t7-malssam-ko .form-input,
+body.t7-malssam-ko .form-select,
+body.t7-malssam-ko .form-textarea { background: #F8FAFC !important; border: 1.5px solid #CBD5E1 !important; color: var(--m7-ink) !important; }
+
+/* ── 6. K-Office Survival Lab (k_office_lab.html -> body.t7-koffice) ───── */
+body.t7-koffice {
+  --bg: #F3F6FA;
+  --card-bg: #FFFFFF;
+  --card-border: #DFE6EE;
+  --text-main: #0F172A;
+  --text-muted: #475569;
+  background: var(--m7-stage) !important;
+  color: var(--m7-ink) !important;
+}
+body.t7-koffice .top-nav {
+  background: #FFFFFF !important;
+  border-color: var(--m7-border) !important;
+  box-shadow: 0 4px 12px rgba(29, 40, 99, 0.06);
+}
+body.t7-koffice .back-link { color: var(--m7-indigo) !important; }
+body.t7-koffice .nav-pill { background: var(--m7-jade-bg) !important; border-color: var(--m7-jade-border) !important; color: var(--m7-jade) !important; }
+body.t7-koffice header {
+  background: linear-gradient(135deg, #1D2863 0%, #24337A 70%, #163C5B 100%);
+  border-radius: 20px;
+  padding: 24px 20px;
+  margin-bottom: 18px;
+  color: #FFFFFF;
+  box-shadow: 0 12px 26px rgba(29, 40, 99, 0.18);
+  text-align: center;
+}
+body.t7-koffice header .badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  color: #FFE4C4;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 3px 11px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+body.t7-koffice header h1 { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; margin-bottom: 6px; }
+body.t7-koffice header .subtitle { color: #DCE4F7 !important; }
+body.t7-koffice .tab-bar {
+  background: #FFFFFF !important;
+  border: 1.5px solid var(--m7-border) !important;
+  border-radius: 14px;
+  padding: 6px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-bottom: 18px;
+}
+body.t7-koffice .tab-btn { color: var(--m7-sub) !important; }
+body.t7-koffice .tab-btn.active { background: var(--m7-indigo) !important; color: #FFFFFF !important; }
+body.t7-koffice .tab-btn:nth-child(1).active { background: var(--m7-crimson) !important; }
+body.t7-koffice .tab-btn:nth-child(2).active { background: var(--m7-jade) !important; }
+body.t7-koffice .tab-btn:nth-child(3).active { background: var(--m7-sunset) !important; }
+body.t7-koffice .panel {
+  background: #FFFFFF !important;
+  border: 1.5px solid var(--m7-border) !important;
+  box-shadow: 0 6px 20px rgba(29, 40, 99, 0.07) !important;
+}
+body.t7-koffice .panel-title { color: var(--m7-indigo) !important; }
+body.t7-koffice .question-box { background: #F8FAFC !important; border-color: var(--m7-border) !important; }
+body.t7-koffice .q-title { color: var(--m7-ink) !important; }
+body.t7-koffice .opt-label { background: #FFFFFF !important; border-color: #E2E8F0 !important; color: var(--m7-sub) !important; }
+body.t7-koffice .opt-label:hover { background: var(--m7-indigo-bg) !important; border-color: var(--m7-indigo) !important; }
+body.t7-koffice .btn-action { background: linear-gradient(135deg, #1D2863, #0D7A6F) !important; }
+
+@media (max-width: 768px) {
+  body.t7-malssam-ko .header-inner,
+  body.t7-malssam-global .header-inner { gap: 8px; }
+  body.t7-malssam-ko .global-lang-group,
+  body.t7-malssam-global .global-lang-group { order: 3; width: 100%; justify-content: center; }
+  body.t7-malssam-ko .era-tab-btn,
+  body.t7-malssam-ko .era-tabs-container #tabSoulBtn,
+  body.t7-malssam-ko .era-tabs-container #tabKakaoBtn,
+  body.t7-malssam-ko .era-tabs-container #tabKofficeBtn,
+  body.t7-malssam-global .era-tab-btn { min-width: 110px; padding: 8px 10px !important; }
+  body.t7-malssam-ko .new-content-promo-card { display: none !important; }
+  body.t7-malssam-ko .word-card { padding: 14px !important; }
+}
