@@ -1,4 +1,4 @@
-// MALSSAM 733 Words Complete Database (Updated 2026-11-13)
+// MALSSAM 753 Words Complete Database
 window.DEFAULT_WORDS = [
   {
     "id": 1,
@@ -35432,5 +35432,1105 @@ window.DEFAULT_WORDS = [
       "ex": "Kayaknya ujianku hancur, jadi aku lagi menurunkan ekspektasi orang tuaku dulu."
     },
     "has_roleplay": true
+  },
+  {
+    "id": 734,
+    "word": "주사위 6이 떴다",
+    "pronunciation": "[주사위 유기 떧따]",
+    "part_of_speech": "관용구 / 문장형 밈",
+    "chosung": "ㅈㅅㅇ6ㅇㄸㄷ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "컨디션, 외모, 실력, 운 등이 그날따라 최고조(대박)에 달했을 때 쓰는 비유적 표현",
+    "origin": "6면체 주사위를 굴렸을 때 나오는 가장 높은 눈 '6'에 빗대어, 기대 이상의 완벽한 상태나 결과를 감탄할 때 쓰이는 밈.",
+    "examples": [
+      "A: 오늘 사진 보니까 얼굴 주사위 6이 떴네!\nB: 인정, 오늘 컨디션 진짜 최고조다."
+    ],
+    "tags": [
+      "문장형밈",
+      "감탄",
+      "최고조",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "최고의 컨디션이나 결과에 달했다",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Rolled a natural 6 / Peak form",
+      "desc": "Idiom meaning one's condition, looks, skill, or luck hit the absolute maximum (like rolling a 6 on a die).",
+      "ex": "A: Your looks today totally rolled a 6! B: Right, peak condition today."
+    },
+    "ja": {
+      "slang": "サイコロの6が出た（絶好調）",
+      "desc": "コンディションやビジュアル、運が最高潮に達したときに使う比喩表現。",
+      "ex": "A: 今日のビジュ、完全にサイコロの6が出たね！ B: それな、絶好調だわ。"
+    },
+    "vi": {
+      "slang": "Tung ra mặt 6 (Đỉnh cao phong độ)",
+      "desc": "Cách nói ví von khi phong độ, ngoại hình hoặc vận may đạt mức tối đa như tung xúc xắc ra mặt 6.",
+      "ex": "A: Hôm nay nhan sắc đúng kiểu tung ra mặt 6 luôn! B: Chuẩn, đỉnh cao phong độ."
+    },
+    "es": {
+      "slang": "Sacó un 6 en el dado (En su mejor momento)",
+      "desc": "Expresión metafórica para decir que la apariencia, habilidad o suerte de alguien está en su punto máximo.",
+      "ex": "A: ¡Hoy tu estilo sacó un 6 en el dado! B: Totalmente, en racha máxima."
+    },
+    "id_lang": {
+      "slang": "Dapat angka 6 di dadu (Lagi gacor maksimal)",
+      "desc": "Ungkapan kiasan saat kondisi, penampilan, atau keberuntungan sedang berada di titik puncak.",
+      "ex": "A: Penampilanmu hari ini benar-benar dapat dadu 6! B: Setuju, lagi maksimal banget."
+    },
+    "romanization": "jusawi yug-i tteotda",
+    "phonetic_respelling": "joo-sah-wee yoo-gee ttuht-ddah"
+  },
+  {
+    "id": 735,
+    "word": "보법이 다르다",
+    "pronunciation": "[보버비 다르다]",
+    "part_of_speech": "관용구 / 문장형 밈",
+    "chosung": "ㅂㅂㅇㄷㄹㄷ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "남들과는 차원이 다른 압도적인 실력·센스·매력을 지녔음을 찬양하는 표현",
+    "origin": "무협 소설의 발걸음 기술 '보법(步法)'에서 유래해, 평범한 수준을 아득히 뛰어넘은 고수나 매력적인 대상을 일컫는 밈.",
+    "examples": [
+      "A: 신입인데 보고서 쓰는 보법이 다르다.\nB: 경력직 뺨치는 내공인데?"
+    ],
+    "tags": [
+      "문장형밈",
+      "찬양",
+      "무협밈",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "남들과 수준이나 방식이 확연히 다르다",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Built different / On another level",
+      "desc": "Originally a martial arts footwork term, used to praise someone whose skill or charm is on a completely different level.",
+      "ex": "A: Their presentation footwork is on another level. B: Totally built different."
+    },
+    "ja": {
+      "slang": "歩法が違う（次元が違う）",
+      "desc": "武侠用語の「歩法」に由来し、他とは次元が違う圧倒的な実力や魅力を称賛する表現。",
+      "ex": "A: 新人なのに資料作りの歩法が違うね。 B: レベルが違いすぎる。"
+    },
+    "vi": {
+      "slang": "Bộ pháp khác bọt (Đẳng cấp khác biệt)",
+      "desc": "Mượn từ thuật ngữ võ hiệp để khen ngợi ai đó có thực lực hoặc sức hút vượt trội hoàn toàn.",
+      "ex": "A: Mới vào làm mà bộ pháp làm việc khác bọt hẳn. B: Đẳng cấp thật sự."
+    },
+    "es": {
+      "slang": "Otro nivel / Paso diferente",
+      "desc": "Término tomado de las artes marciales para elogiar a alguien con una habilidad o carisma muy superior al resto.",
+      "ex": "A: Su técnica está en otro nivel. B: Totalmente fuera de serie."
+    },
+    "id_lang": {
+      "slang": "Langkahnya beda (Levelnya beda)",
+      "desc": "Istilah dari cerita silat yang dipakai untuk memuji kemampuan atau pesona seseorang yang jauh di atas rata-rata.",
+      "ex": "A: Anak baru tapi gaya kerjanya udah beda level. B: Emang jago banget."
+    },
+    "romanization": "bobeob-i dareuda",
+    "phonetic_respelling": "boh-buh-bee dah-reu-dah"
+  },
+  {
+    "id": 736,
+    "word": "너 뭐 돼?",
+    "pronunciation": "[너 뭐 돼]",
+    "part_of_speech": "문장형 밈 / 관용구",
+    "chosung": "ㄴㅁㄷ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "상대방이 믿기 힘든 엄청난 능력이나 결과를 보여줄 때 어이없음과 감탄을 섞어 던지는 말",
+    "origin": "원래 시비 걸 때 쓰던 말투가, 반전으로 상대의 대단한 성과나 재능을 치켜세우는 유쾌한 감탄 밈으로 정착.",
+    "examples": [
+      "A: 나 이번 공모전 대상 탔어.\nB: 헐, 너 뭐 돼?? 진짜 대단하다!"
+    ],
+    "tags": [
+      "문장형밈",
+      "감탄",
+      "장난",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "너 대체 얼마나 대단한 사람이냐",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Who even are you?! (Impressed)",
+      "desc": "A playful phrase mixing disbelief and admiration when someone pulls off something extraordinary.",
+      "ex": "A: I won first place! B: Wait, who even are you?! That's insane!"
+    },
+    "ja": {
+      "slang": "あんた何者？（すごいという意味）",
+      "desc": "相手の信じられないほどの能力や成果に、呆れと感嘆を混ぜて投げかけるユーモラスな表現。",
+      "ex": "A: 今回のコンテストで大賞取ったよ。 B: え、あんた何者！？すごすぎ！"
+    },
+    "vi": {
+      "slang": "Mày là ai vậy?! (Khen ngợi)",
+      "desc": "Câu nói đùa pha lẫn sự kinh ngạc và ngưỡng mộ khi ai đó đạt thành tích không tưởng.",
+      "ex": "A: Tớ vừa giành giải nhất rồi! B: Ủa, mày là ai vậy trời?! Đỉnh quá!"
+    },
+    "es": {
+      "slang": "¿Pero quién eres tú? (Impresionado)",
+      "desc": "Expresión divertida que mezcla incredulidad y admiración ante un logro sorprendente.",
+      "ex": "A: ¡Gané el primer premio! B: ¿Pero qué eres tú?! ¡Increíble!"
+    },
+    "id_lang": {
+      "slang": "Lu siapa sih sebenernya?! (Kagum)",
+      "desc": "Ungkapan bercanda penuh kekaguman saat seseorang menunjukkan pencapaian luar biasa.",
+      "ex": "A: Aku menang juara satu lomba! B: Buset, lu siapa sih sebenernya?! Keren banget!"
+    },
+    "romanization": "neo mwo dwae?",
+    "phonetic_respelling": "nuh mwoh dwae"
+  },
+  {
+    "id": 737,
+    "word": "스트레스 많이 받을 거야",
+    "pronunciation": "[스트레쓰 마니 바들 꺼야]",
+    "part_of_speech": "문장형 밈",
+    "chosung": "ㅅㅌㄹㅅㅁㅇㅂㅇㄱㅇ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "누군가 고생하거나 답답한 상황에 처했을 때 덤덤하고 무해하게 공감·위로하며 붙이는 밈",
+    "origin": "방송인 김동현의 특유 화법에서 유래해, 숏폼·댓글창에서 어떤 빡센 상황에도 만능으로 갖다 붙이는 유행어.",
+    "examples": [
+      "A: 야근 확정인데 비까지 쏟아지네.\nB: 어휴, 스트레스 많이 받을 거야..."
+    ],
+    "tags": [
+      "문장형밈",
+      "김동현밈",
+      "유튜브밈",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "정말 힘들고 스트레스가 크겠다",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "You must be getting so stressed",
+      "desc": "A deadpan meme quote used to react sympathetically (and humorously) to any frustrating or exhausting situation.",
+      "ex": "A: Overtime again and it's pouring rain. B: Oh man, you must be getting so stressed..."
+    },
+    "ja": {
+      "slang": "ストレスかなり溜まるだろうね",
+      "desc": "苦労している人や大変な状況に対して、淡々とユーモラスに共感を示すミーム表現。",
+      "ex": "A: 残業確定なのに雨まで降ってきた。 B: うわ、それストレスかなり溜まるだろうね…。"
+    },
+    "vi": {
+      "slang": "Chắc áp lực lắm đây",
+      "desc": "Câu meme nói với giọng điệu bình thản để đồng cảm một cách hài hước với tình huống mệt mỏi.",
+      "ex": "A: Chắc chắn phải tăng ca mà trời còn mưa to. B: Ôi, chắc áp lực lắm đây..."
+    },
+    "es": {
+      "slang": "Te vas a estresar mucho",
+      "desc": "Frase meme dicha con tono calmado para reaccionar con humor ante situaciones agotadoras.",
+      "ex": "A: Horas extra y lluvia fuerte. B: Uy, te vas a estresar mucho..."
+    },
+    "id_lang": {
+      "slang": "Pasti stres berat tuh",
+      "desc": "Meme kalimat datar yang dipakai untuk merespons situasi melelahkan atau bikin kesal dengan gaya santai.",
+      "ex": "A: Lembur lagi dan hujan deras. B: Waduh, pasti stres berat tuh..."
+    },
+    "romanization": "seuteureseu mani badeul kkeoya",
+    "phonetic_respelling": "seu-teu-reh-sseu mah-nee bah-deul kkuh-yah"
+  },
+  {
+    "id": 738,
+    "word": "운동 많이 된다",
+    "pronunciation": "[운동 마니 된다]",
+    "part_of_speech": "문장형 밈",
+    "chosung": "ㅇㄷㅁㅇㄷㄷ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "육체적·정신적으로 힘들어 보이는 상황에 긍정 회로(?)를 돌리며 장난스럽게 치켜세우는 밈",
+    "origin": "방송인 김동현의 격투기/운동인 특유 멘트에서 유래해, 고된 노동이나 난감한 상황에도 '운동된다'며 붙이는 밈.",
+    "examples": [
+      "A: 엘리베이터 고장 나서 15층 걸어 올라가는 중.\nB: 와, 하체 운동 많이 된다~"
+    ],
+    "tags": [
+      "문장형밈",
+      "김동현밈",
+      "긍정회로",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "고생스럽지만 몸에 좋은 자극이 되겠다",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Great workout! (Meme)",
+      "desc": "Humorously framing any physically or mentally grueling situation as 'a great workout'.",
+      "ex": "A: Elevator broke, climbing 15 floors. B: Nice, great workout!"
+    },
+    "ja": {
+      "slang": "いい運動になるね",
+      "desc": "肉体的・精神的にきつい状況でも、無理やり前向きに「いい運動になる」と茶化すミーム。",
+      "ex": "A: エレベーター故障で15階まで階段だよ。 B: おお、いい運動になるね〜。"
+    },
+    "vi": {
+      "slang": "Tập thể dục tốt lắm đấy",
+      "desc": "Cách nói đùa biến mọi tình huống vất vả thành 'rất tốt cho việc rèn luyện sức khỏe'.",
+      "ex": "A: Thang máy hỏng phải leo bộ 15 tầng. B: Quá đã, tập thể dục tốt lắm đấy~"
+    },
+    "es": {
+      "slang": "Es un gran ejercicio",
+      "desc": "Frase irónica para ver el lado positivo de cualquier situación agotadora como si fuera ejercicio.",
+      "ex": "A: Subiendo 15 pisos a pie. B: ¡Qué gran ejercicio!"
+    },
+    "id_lang": {
+      "slang": "Lumayan banget buat olahraga",
+      "desc": "Meme bercanda yang menyebut situasi melelahkan sebagai olahraga yang bagus.",
+      "ex": "A: Lift rusak, naik 15 lantai jalan kaki. B: Wah, lumayan banget buat olahraga tuh~"
+    },
+    "romanization": "undong mani doenda",
+    "phonetic_respelling": "oon-dong mah-nee dwen-dah"
+  },
+  {
+    "id": 739,
+    "word": "~하는 나, 제법 젠틀해요",
+    "pronunciation": "[하는 나 제법 젠틀해요]",
+    "part_of_speech": "문장형 밈 / 짤",
+    "chosung": "ㅎㄴㄴㅈㅂㅈㅌㅎㅇ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "일상의 아주 사소하고 당연한 선행이나 행동을 해놓고 뻔뻔하게 스스로를 찬양할 때 쓰는 밈",
+    "origin": "유튜브·릴스 등에서 사소한 행동(분리수거, 양보 등)에 과장된 자부심을 부여하는 짤/내레이션에서 유행.",
+    "examples": [
+      "A: 다 마신 컵 바로 씻어서 엎어둠.\nB: 설거지 바로 하는 나, 제법 젠틀해요."
+    ],
+    "tags": [
+      "문장형밈",
+      "자화자찬",
+      "릴스밈",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "작은 일을 해낸 나 자신이 꽤 멋지다",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Me doing ~, quite the gentleman",
+      "desc": "A playful self-praise meme used after doing a tiny, ordinary good deed.",
+      "ex": "A: Washed my mug right away. B: Me doing dishes immediately, quite the gentleman."
+    },
+    "ja": {
+      "slang": "〜する私、結構ジェントルです",
+      "desc": "日常のちょっとした当たり前の行動をした後、大げさに自画自賛するミーム。",
+      "ex": "A: 飲み終わったコップすぐ洗った。 B: すぐ洗い物する私、結構ジェントルです。"
+    },
+    "vi": {
+      "slang": "Mình làm ~, cũng ra dáng quý ông đấy chứ",
+      "desc": "Câu meme tự khen bản thân một cách hài hước sau khi làm một việc tốt nhỏ nhặt.",
+      "ex": "A: Uống xong rửa cốc ngay. B: Mình rửa bát liền tay, cũng ra dáng quý ông đấy chứ."
+    },
+    "es": {
+      "slang": "Yo haciendo ~, bastante caballeroso",
+      "desc": "Meme de autoelogio exagerado tras hacer algo cotidiano y simple.",
+      "ex": "A: Lavé la taza al instante. B: Yo lavando al instante, bastante caballeroso."
+    },
+    "id_lang": {
+      "slang": "Aku yang ngelakuin ~, lumayan gentleman juga",
+      "desc": "Meme memuji diri sendiri secara berlebihan setelah melakukan hal kecil yang biasa saja.",
+      "ex": "A: Habis minum langsung cuci gelas. B: Aku yang langsung cuci piring, lumayan gentleman juga."
+    },
+    "romanization": "~haneun na, jebeop jenteulhaeyo",
+    "phonetic_respelling": "hah-neun nah, jeh-buhp jen-teul-hae-yo"
+  },
+  {
+    "id": 740,
+    "word": "이미 아멘을 하셨습니다",
+    "pronunciation": "[이미 아메늘 하셨씀니다]",
+    "part_of_speech": "문장형 밈 / 주접",
+    "chosung": "ㅇㅁㅇㅁㅇㅎㅅㅅㄴㄷ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "대상의 비주얼이나 실력이 너무 은혜로워서 저절로 경건해지고 찬양이 나온다는 주접 문장",
+    "origin": "종교 커뮤니티/시스템 알림 문구 해프닝에서 파생되어, 아이돌·최애 비주얼에 감탄할 때 쓰는 대표 밈.",
+    "examples": [
+      "A: 이번 콘서트 직캠 썸네일 봤어?\nB: 보자마자 이미 아멘을 하셨습니다..."
+    ],
+    "tags": [
+      "문장형밈",
+      "주접멘트",
+      "덕질",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "너무 완벽하고 은혜로워서 감탄이 절로 나온다",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Already said Amen (Awestruck)",
+      "desc": "A fan meme saying someone's visuals or talent are so heavenly that you instinctively say 'Amen'.",
+      "ex": "A: Did you see that concert photo? B: I already said Amen..."
+    },
+    "ja": {
+      "slang": "すでにアーメンを唱えました",
+      "desc": "推しのビジュアルや実力が神々しすぎて、思わず拝んでしまうときに使うオタクミーム。",
+      "ex": "A: 今回のライブ写真見た？ B: 見た瞬間、すでにアーメンを唱えました…。"
+    },
+    "vi": {
+      "slang": "Đã thốt lên Amen từ lúc nào",
+      "desc": "Câu meme khen thần tượng đẹp hoặc tài năng đến mức thần thánh khiến người xem phải chắp tay.",
+      "ex": "A: Xem ảnh concert mới chưa? B: Vừa thấy là đã thốt lên Amen rồi..."
+    },
+    "es": {
+      "slang": "Ya dije Amén (Maravillado)",
+      "desc": "Meme fan para decir que alguien se ve tan celestial que dan ganas de rezar.",
+      "ex": "A: ¿Viste esa foto? B: Ya dije Amén al instante..."
+    },
+    "id_lang": {
+      "slang": "Sudah langsung bilang Amin",
+      "desc": "Meme fangirling/fanboying saat melihat visual atau bakat idola yang terlalu memukau.",
+      "ex": "A: Udah lihat foto konsernya? B: Baru lihat langsung auto bilang Amin..."
+    },
+    "romanization": "imi amen-eul hasyeotseumnida",
+    "phonetic_respelling": "ee-mee ah-meh-neul hah-shyuht-sseum-nee-dah"
+  },
+  {
+    "id": 741,
+    "word": "궁전으로 갈 수도 있어",
+    "pronunciation": "[궁저느로 갈 쑤도 이써]",
+    "part_of_speech": "문장형 밈",
+    "chosung": "ㄱㅈㅇㄹㄱㅅㄷㅇㅇ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "기분이 너무 좋거나 황홀해서 어디든 날아갈 것 같은 극상의 행복감을 표현하는 말",
+    "origin": "노래 가사(우리 집 -> 궁전) 및 팬덤 밈에서 유래해, 텐션이 하늘을 찌를 때 쓰는 유쾌한 문장.",
+    "examples": [
+      "A: 금요일 오후 6시 퇴근 완료!\nB: 지금 기분이면 궁전으로 갈 수도 있어!"
+    ],
+    "tags": [
+      "문장형밈",
+      "행복",
+      "텐션업",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "기분이 너무 좋아 황홀할 지경이다",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Could literally go to a palace right now",
+      "desc": "A meme expressing extreme euphoria and excitement, as if you could float straight to a palace.",
+      "ex": "A: Clocked out on Friday! B: Feeling so good I could go to a palace right now!"
+    },
+    "ja": {
+      "slang": "宮殿にだって行けそう",
+      "desc": "気分が最高に良くて舞い上がりそうな幸福感を表現するミーム。",
+      "ex": "A: 金曜日の定時退社完了！ B: 今の気分なら宮殿にだって行けそう！"
+    },
+    "vi": {
+      "slang": "Vui đến mức có thể đi thẳng vào cung điện",
+      "desc": "Cách diễn đạt niềm vui tột độ, phấn khích như muốn bay thẳng đến cung điện.",
+      "ex": "A: Tan làm chiều thứ Sáu rồi! B: Tâm trạng này đi thẳng vào cung điện cũng được!"
+    },
+    "es": {
+      "slang": "Podría irme hasta un palacio ahora",
+      "desc": "Expresión de euforia extrema cuando estás tan feliz que sientes que podrías ir a un palacio.",
+      "ex": "A: ¡Salida del viernes! B: ¡Con esta alegría me voy hasta un palacio!"
+    },
+    "id_lang": {
+      "slang": "Rasanya bisa langsung pergi ke istana",
+      "desc": "Ungkapan rasa bahagia dan euforia yang meluap-luap.",
+      "ex": "A: Jumat sore udah pulang kerja! B: Saking senangnya rasanya bisa langsung ke istana!"
+    },
+    "romanization": "gungjeon-euro gal sudo isseo",
+    "phonetic_respelling": "goong-juh-neu-ro gahl ssoo-do ee-ssuh"
+  },
+  {
+    "id": 742,
+    "word": "알고리즘 탔다",
+    "pronunciation": "[알고리즘 탇따]",
+    "part_of_speech": "관용구 / 문장형 밈",
+    "chosung": "ㅇㄱㄹㅈㅌㄷ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "SNS·유튜브·틱톡 등에서 게시물이나 영상이 추천 시스템에 걸려 조회수가 폭발적으로 늘어난 상태",
+    "origin": "숏폼 플랫폼 추천 알고리즘의 선택을 받아 떡상하는 현상을 '파도를 타다'에 빗대어 표현.",
+    "examples": [
+      "A: 어제 올린 고양이 쇼츠 조회수 100만 넘었어!\nB: 대박, 제대로 알고리즘 탔다!"
+    ],
+    "tags": [
+      "문장형밈",
+      "숏폼",
+      "조회수떡상",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "플랫폼 추천 시스템에 노출되어 큰 인기를 얻었다",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Hit the algorithm / Went viral",
+      "desc": "When a video or post gets picked up by the platform's recommendation algorithm and blows up in views.",
+      "ex": "A: My cat short hit 1M views! B: Whoa, you totally hit the algorithm!"
+    },
+    "ja": {
+      "slang": "アルゴリズムに乗った（バズった）",
+      "desc": "SNSやショート動画がおすすめ機能に載り、再生数が爆発的に伸びた状態。",
+      "ex": "A: 昨日上げた猫のショートが100万回再生超えた！ B: すご、完全にアルゴリズムに乗ったね！"
+    },
+    "vi": {
+      "slang": "Lên xu hướng thuật toán rồi",
+      "desc": "Khi video hoặc bài viết được thuật toán đề xuất đẩy lên và tăng vọt lượt xem.",
+      "ex": "A: Video mèo hôm qua vượt 1 triệu view rồi! B: Đỉnh quá, lên xu hướng thuật toán rồi!"
+    },
+    "es": {
+      "slang": "Entró en el algoritmo (Se hizo viral)",
+      "desc": "Cuando un video es impulsado por el algoritmo de recomendación y explota en vistas.",
+      "ex": "A: ¡Mi short llegó al millón! B: ¡Qué suerte, entró en el algoritmo!"
+    },
+    "id_lang": {
+      "slang": "Kena algoritma (FYP)",
+      "desc": "Kondisi saat konten masuk ke sistem rekomendasi platform dan ditonton banyak orang.",
+      "ex": "A: Video kucingku tembus 1 juta views! B: Gokil, beneran kena algoritma nih!"
+    },
+    "romanization": "algorijeum tatda",
+    "phonetic_respelling": "ahl-go-ree-jeum taht-ddah"
+  },
+  {
+    "id": 743,
+    "word": "팬은 아님 ❌",
+    "pronunciation": "[패는 아님]",
+    "part_of_speech": "문장형 밈 / 댓글 밈",
+    "chosung": "ㅍㅇㅇㄴ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "엄청난 칭찬이나 애정 어린 장문의 글을 남긴 뒤, 사심을 유머러스하게 부인하며 마무리하는 밈",
+    "origin": "가수 스윙스 등 인터넷 댓글 문화에서 유래해 '사랑해 / 협찬 아님 ❌ / 팬은 아님 ❌'처럼 반전 마무리에 쓰임.",
+    "examples": [
+      "A: 이 배우 연기 진짜 미쳤고 비주얼도 완벽하고 다 잘함. 팬은 아님 ❌\nB: ㅋㅋㅋㅋ 누가 봐도 찐팬이면서!"
+    ],
+    "tags": [
+      "문장형밈",
+      "스윙스밈",
+      "반전유머",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "진심으로 칭찬하지만 사심은 없다(는 농담)",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Not a fan though ❌ (Clearly a fan)",
+      "desc": "A humorous sign-off added after writing high praise, playfully denying any bias.",
+      "ex": "A: Their acting and visuals are literally 10/10. Not a fan though ❌ B: Haha, sure you aren't!"
+    },
+    "ja": {
+      "slang": "ファンではない ❌（絶対ファン）",
+      "desc": "長文でべた褒めした最後に、わざと「ファンではない❌」と否定して笑いを誘うミーム。",
+      "ex": "A: 演技もビジュも完璧すぎる。ファンではない❌ B: いや絶対ファンでしょw"
+    },
+    "vi": {
+      "slang": "Không phải fan đâu nha ❌",
+      "desc": "Câu chốt hài hước sau khi khen ngợi hết lời để phủ nhận tình cảm riêng tư một cách dí dỏm.",
+      "ex": "A: Diễn xuất lẫn nhan sắc đều 10 điểm. Không phải fan đâu ❌ B: Haha nhìn là biết fan cứng!"
+    },
+    "es": {
+      "slang": "No soy fan igual ❌",
+      "desc": "Cierre humorístico tras un gran elogio para negar irónicamente ser fanático.",
+      "ex": "A: Su talento es perfecto. No soy fan igual ❌ B: Jaja, seguro que sí!"
+    },
+    "id_lang": {
+      "slang": "Bukan fans padahal ❌",
+      "desc": "Penutup komentar lucu setelah memuji habis-habisan untuk menyangkal secara bercanda.",
+      "ex": "A: Akting sama visualnya sempurna banget. Bukan fans padahal ❌ B: Hahaha ketahuan banget fans berat!"
+    },
+    "romanization": "paen-eun anim",
+    "phonetic_respelling": "pae-neun ah-neem"
+  },
+  {
+    "id": 744,
+    "word": "이왜진?",
+    "pronunciation": "[이왜진]",
+    "part_of_speech": "문장형 줄임말 / 밈",
+    "chosung": "ㅇㅇㅈ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "'이게 왜 진짜야?'의 줄임말로, 농담이나 합성인 줄 알았던 일이 실제로 벌어졌을 때 쓰는 반응",
+    "origin": "커뮤니티에서 믿기 힘든 뉴스·콜라보·사건을 접했을 때 충격을 표현하며 확산된 문장형 밈.",
+    "examples": [
+      "A: 둘이 진짜로 콜라보 앨범 낸대!\nB: 헐 이왜진?? 만우절인 줄 알았는데!"
+    ],
+    "tags": [
+      "문장형밈",
+      "충격",
+      "리액션",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "이게 어떻게 실제로 일어난 일이지?",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Wait, how is this real?!",
+      "desc": "Short for 'How is this actually real?', used when something unbelievable turns out to be true.",
+      "ex": "A: They're actually dropping a collab! B: Wait, how is this real?!"
+    },
+    "ja": {
+      "slang": "これマジ？（なんでこれが本当なの？）",
+      "desc": "嘘や冗談だと思っていたことが現実に起きたときの驚きを表す略語ミーム。",
+      "ex": "A: 二人が本当にコラボするらしいよ！ B: えっ、これマジ？！"
+    },
+    "vi": {
+      "slang": "Cái này là thật hả trời?!",
+      "desc": "Viết tắt của 'Tại sao chuyện này lại là thật?', dùng khi điều khó tin hóa ra lại có thật.",
+      "ex": "A: Hai người đó hợp tác thật đấy! B: Trời, cái này là thật hả?!"
+    },
+    "es": {
+      "slang": "¿Cómo es esto real?!",
+      "desc": "Abreviatura de '¿Por qué esto es real?', usada ante algo increíble que resulta cierto.",
+      "ex": "A: ¡Van a colaborar de verdad! B: ¿Cómo es esto real?!"
+    },
+    "id_lang": {
+      "slang": "Kok ini beneran sih?!",
+      "desc": "Singkatan dari 'Kenapa ini nyata?', dipakai saat hal yang dikira bercanda ternyata terjadi betulan.",
+      "ex": "A: Mereka beneran kolaborasi! B: Hah, kok ini beneran sih?!"
+    },
+    "romanization": "iwaejin?",
+    "phonetic_respelling": "ee-wae-jin"
+  },
+  {
+    "id": 745,
+    "word": "장항준적 사고",
+    "pronunciation": "[장항준적 싸고]",
+    "part_of_speech": "관용구 / 밈",
+    "chosung": "ㅈㅎㅈㅈㅅㄱ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "힘들거나 난감한 상황에서도 스트레스를 받지 않고 특유의 유쾌함과 해탈로 긍정하는 태도",
+    "origin": "영화감독 장항준의 낙천적이고 유쾌한 어록에서 유래, '원영적 사고'와 함께 양대 긍정 사고 밈으로 유행.",
+    "examples": [
+      "A: 비 와서 소풍 망했는데 어쩌지?\nB: 괜찮아, 집에서 파전 구워 먹으면 되지! 완전 장항준적 사고네."
+    ],
+    "tags": [
+      "문장형밈",
+      "긍정사고",
+      "해탈",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "매사를 낙천적이고 유쾌하게 받아들이는 사고방식",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Jang Hang-jun mindset (Carefree optimism)",
+      "desc": "A cheerful, stress-free mindset of accepting setbacks with humor and relaxed optimism.",
+      "ex": "A: Picnic rained out! B: We can just eat snacks at home! Total carefree optimism."
+    },
+    "ja": {
+      "slang": "チャン・ハンジュン的思考（超楽観主義）",
+      "desc": "大変な状況でもストレスを溜めず、持ち前の明るさと達観でポジティブに受け流す思考法。",
+      "ex": "A: 雨でピクニック中止だ…。 B: 家で美味しいもの食べればいいよ！超楽観的だね。"
+    },
+    "vi": {
+      "slang": "Tư duy kiểu Jang Hang-jun (Lạc quan vô tư)",
+      "desc": "Thái độ sống lạc quan, hài hước và không tự gây áp lực dù gặp tình huống khó khăn.",
+      "ex": "A: Trời mưa hỏng buổi dã ngoại rồi! B: Ở nhà ăn ngon càng sướng! Tư duy lạc quan đỉnh."
+    },
+    "es": {
+      "slang": "Mentalidad optimista y relajada",
+      "desc": "Actitud relajada y humorística frente a los problemas sin dejarse estresar.",
+      "ex": "A: Llovió en el picnic. B: ¡Mejor nos quedamos comiendo en casa! Pura mentalidad relajada."
+    },
+    "id_lang": {
+      "slang": "Pola pikir santai penuh tawa",
+      "desc": "Sikap hidup optimistis yang menghadapi kesulitan dengan santai dan tanpa stres.",
+      "ex": "A: Piknik batal karena hujan! B: Santai, di rumah aja makan enak! Optimis banget."
+    },
+    "romanization": "janghangjunjeok sago",
+    "phonetic_respelling": "jahng-hahng-joon-juhk sah-go"
+  },
+  {
+    "id": 746,
+    "word": "나 왜 이 순간이 영원할 것 같지",
+    "pronunciation": "[나 왜 이 순간이 영원할 껃 깓찌]",
+    "part_of_speech": "문장형 밈",
+    "chosung": "ㄴㅇㅇㅅㄱㅇㅇㅇㅎㄱㄱㅈ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "스포츠 경기나 놀이가 한창 재밌어 지금 이 행복한 몰입감이 멈췄으면 좋겠을 때 쓰는 과몰입 문장",
+    "origin": "야구·스포츠 팬덤 및 숏폼 릴스에서 벅차오르는 순간을 캡처하며 쓰기 시작해 일상 밈으로 확산.",
+    "examples": [
+      "A: 우리 팀 역전승 직전이고 분위기도 최고다.\nB: 나 왜 이 순간이 영원할 것 같지...?"
+    ],
+    "tags": [
+      "문장형밈",
+      "과몰입",
+      "행복",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "지금 이 벅차고 행복한 순간이 끝없이 이어질 것 같다",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Why does this moment feel eternal?",
+      "desc": "An over-immersed meme quote used when you're enjoying a thrilling or happy moment so much you wish time would stop.",
+      "ex": "A: Our team is about to win! B: Why does this moment feel like it'll last forever...?"
+    },
+    "ja": {
+      "slang": "なんでこの瞬間が永遠に続きそうなんだろう",
+      "desc": "試合や楽しい時間が最高潮で、この幸せがずっと続いてほしいと没入したときに使うセリフ。",
+      "ex": "A: 逆転勝利目前で最高！ B: なんでこの瞬間が永遠に続きそうなんだろう…。"
+    },
+    "vi": {
+      "slang": "Sao cảm giác khoảnh khắc này sẽ mãi mãi nhỉ?",
+      "desc": "Câu nói khi quá đắm chìm vào niềm hạnh phúc hiện tại đến mức ước thời gian ngừng trôi.",
+      "ex": "A: Đội mình sắp lội ngược dòng rồi! B: Sao cảm giác khoảnh khắc này sẽ kéo dài mãi nhỉ...?"
+    },
+    "es": {
+      "slang": "¿Por qué siento que este momento será eterno?",
+      "desc": "Frase usada cuando estás tan feliz y absorto en un instante que deseas que nunca termine.",
+      "ex": "A: ¡Vamos ganando! B: ¿Por qué siento que este momento será eterno...?"
+    },
+    "id_lang": {
+      "slang": "Kenapa rasanya momen ini bakal abadi ya?",
+      "desc": "Kalimat saat sedang sangat menikmati momen bahagia hingga berharap waktu berhenti.",
+      "ex": "A: Tim kita hampir menang! B: Kenapa rasanya momen ini bakal abadi ya...?"
+    },
+    "romanization": "na wae i sungan-i yeongwonhal geot gatji",
+    "phonetic_respelling": "nah wae ee soon-gahn-ee yuhng-wohn-hahl guht gaht-jjee"
+  },
+  {
+    "id": 747,
+    "word": "하룰라라 간다",
+    "pronunciation": "[하룰라라 간다]",
+    "part_of_speech": "문장형 밈 / 감탄",
+    "chosung": "ㅎㄹㄹㄹㄱㄷ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "너무 행복하거나 반대로 너무 어이없고 웃겨서 정신이 아득해질 때 쓰는 극단적 감정 표현",
+    "origin": "'하늘나라 간다'를 귀엽고 혀 짧은 발음으로 변형한 밈으로, 극한의 기쁨이나 현타가 올 때 사용.",
+    "examples": [
+      "A: 치킨에 맥주 조합 한 입 먹음.\nB: 크으... 맛 미쳤다, 진짜 하룰라라 간다!"
+    ],
+    "tags": [
+      "문장형밈",
+      "감탄",
+      "귀여운발음",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "너무 좋거나 놀라서 하늘로 날아갈 것 같다",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Ascending to heaven (Overwhelmed)",
+      "desc": "Cute misspelling of 'going to heaven', used when something is overwhelmingly delicious, funny, or exciting.",
+      "ex": "A: One bite of that fried chicken. B: Oh man, I'm literally ascending to heaven!"
+    },
+    "ja": {
+      "slang": "天国（はるらら）行く",
+      "desc": "「天国へ行く」を可愛く崩した言い方で、最高に幸せだったり面白すぎたりするときに使う表現。",
+      "ex": "A: このチキン最高にうまい！ B: マジで天国行くわ！"
+    },
+    "vi": {
+      "slang": "Bay lên thiên đường luôn",
+      "desc": "Cách nói biến tấu dễ thương của 'lên thiên đường' khi quá sung sướng hoặc buồn cười.",
+      "ex": "A: Gà rán ngon xuất sắc! B: Trời ơi, bay lên thiên đường luôn mất!"
+    },
+    "es": {
+      "slang": "Me voy directo al cielo",
+      "desc": "Expresión tierna para decir que algo es tan bueno o gracioso que te sientes en el cielo.",
+      "ex": "A: ¡Este pollo está increíble! B: ¡Me voy directo al cielo!"
+    },
+    "id_lang": {
+      "slang": "Melayang ke surga",
+      "desc": "Pelafalan lucu dari 'pergi ke surga', dipakai saat merasa sangat bahagia atau kagum.",
+      "ex": "A: Ayam gorengnya enak parah! B: Gila, berasa melayang ke surga!"
+    },
+    "romanization": "harullara ganda",
+    "phonetic_respelling": "hah-rool-lah-rah gahn-dah"
+  },
+  {
+    "id": 748,
+    "word": "밤티 반대말은 장원영",
+    "pronunciation": "[밤티 반대마른 장워녕]",
+    "part_of_speech": "문장형 밈 / 비유",
+    "chosung": "ㅂㅌㅂㄷㅁㅇㅈㅇㅇ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "촌스럽고 어설픈 느낌('밤티')의 정반대인 극상의 화려함과 완벽함을 칭찬할 때 쓰는 표현",
+    "origin": "1020 세대에서 '촌스럽다'는 뜻으로 쓰이는 '밤티'의 대척점에 화려함의 대명사 '장원영'을 둔 숏폼 밈.",
+    "examples": [
+      "A: 오늘 코디랑 메이크업 완전 완벽한데?\nB: 고마워, 오늘 밤티 반대말은 장원영 모드임!"
+    ],
+    "tags": [
+      "문장형밈",
+      "패션",
+      "비주얼",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "촌스러움과는 거리가 먼 완벽하고 화려한 스타일",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "The exact opposite of tacky = Peak glam",
+      "desc": "A meme contrasting 'bamti' (tacky/awkward) with ultimate glamour and perfection.",
+      "ex": "A: Your outfit is flawless today! B: Thanks, total peak-glam mode today!"
+    },
+    "ja": {
+      "slang": "ダサいの反対語はチャン・ウォニョン（超洗練）",
+      "desc": "野暮ったい（バムティ）の対極として、究極の華やかさと完璧さを褒める若者ミーム。",
+      "ex": "A: 今日のコーデ完璧すぎ！ B: 今日はとことん華やかモードなの！"
+    },
+    "vi": {
+      "slang": "Trái ngược với quê mùa là đỉnh cao lộng lẫy",
+      "desc": "Câu meme đối lập giữa sự sến súa ('bamti') với vẻ đẹp hoàn hảo, sang chảnh bậc nhất.",
+      "ex": "A: Hôm nay phối đồ đỉnh quá! B: Hôm nay bật chế độ lộng lẫy tuyệt đối mà!"
+    },
+    "es": {
+      "slang": "Lo opuesto a lo cursi = Glamour absoluto",
+      "desc": "Meme que contrasta lo anticuado con el máximo glamour y perfección.",
+      "ex": "A: ¡Tu look hoy es perfecto! B: ¡Modo glamour absoluto activado!"
+    },
+    "id_lang": {
+      "slang": "Lawan katanya norak = Glamor maksimal",
+      "desc": "Meme yang mempertentangkan gaya kampungan dengan kesempurnaan dan kemewahan maksimal.",
+      "ex": "A: Outfit hari ini sempurna banget! B: Jelas, lagi mode glamor maksimal nih!"
+    },
+    "romanization": "bamti bandaemal-eun Jang Wonyoung",
+    "phonetic_respelling": "bahm-tee bahn-dae-mah-reun jahng wohn-yuhng"
+  },
+  {
+    "id": 749,
+    "word": "난리자베스 났다",
+    "pronunciation": "[난리자베쓰 난따]",
+    "part_of_speech": "관용구 / 문장형 밈",
+    "chosung": "ㄴㄹㅈㅂㅅㄴㄷ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "단톡방이나 현장이 엄청나게 시끄럽고 들떴거나 대소동이 벌어졌을 때 과장해 쓰는 말",
+    "origin": "'난리법석'과 이름 '엘리자베스'를 결합해 리듬감을 살린 2025~2026 Z세대 대표 유행어.",
+    "examples": [
+      "A: 오늘 점심 회식 메뉴 소고기래!\nB: 헐, 팀 단톡방 지금 난리자베스 났다!"
+    ],
+    "tags": [
+      "문장형밈",
+      "대소동",
+      "단톡방",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "큰 소동이 나고 분위기가 몹시 들떴다",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Total royal chaos broke out",
+      "desc": "A playful pun combining 'nanri' (commotion) and 'Elizabeth' to describe a hyped or chaotic scene.",
+      "ex": "A: Free steak for lunch! B: The group chat is going totally wild right now!"
+    },
+    "ja": {
+      "slang": "大騒ぎ（ナンリザベス）になった",
+      "desc": "「大騒ぎ（ナンリ）」と「エリザベス」を掛け合わせた、場が熱狂・混乱しているときの流行語。",
+      "ex": "A: 今日のランチ焼肉だって！ B: チームのグループチャットが大騒ぎになってる！"
+    },
+    "vi": {
+      "slang": "Náo loạn cả lên rồi",
+      "desc": "Cách chơi chữ vui nhộn diễn tả bầu không khí đang cực kỳ náo nhiệt, rộn ràng.",
+      "ex": "A: Trưa nay công ty đãi thịt bò! B: Nhóm chat đang náo loạn cả lên rồi!"
+    },
+    "es": {
+      "slang": "Se armó un alboroto total",
+      "desc": "Juego de palabras divertido para describir una situación muy ruidosa o emocionante.",
+      "ex": "A: ¡Hoy hay carne gratis! B: ¡El chat grupal está hecho un alboroto total!"
+    },
+    "id_lang": {
+      "slang": "Hebohnya udah level maksimal",
+      "desc": "Pelesetan lucu untuk menggambarkan suasana grup atau tempat yang mendadak sangat ramai dan heboh.",
+      "ex": "A: Makan siang hari ini daging sapi! B: Grup chat langsung heboh maksimal!"
+    },
+    "romanization": "nanrijabeseu natda",
+    "phonetic_respelling": "nahn-ree-jah-beh-sseu naht-ddah"
+  },
+  {
+    "id": 750,
+    "word": "체포하겠어",
+    "pronunciation": "[체포하게써]",
+    "part_of_speech": "문장형 밈 / 다짐",
+    "chosung": "ㅊㅍㅎㄱㅇ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "이루고 싶은 긍정적인 목표나 소원을 '~~하겠어' 운율에 맞춰 유쾌하게 다짐하거나 장난칠 때 쓰는 말",
+    "origin": "아이돌 노래 가사 및 숏폼 챌린지에서 유래해 '취뽀하겠어', '성공하겠어' 등으로 변주되는 밈.",
+    "examples": [
+      "A: 내일 면접 잘 보고 와!\nB: 응! 무조건 합격으로 체포하겠어!"
+    ],
+    "tags": [
+      "문장형밈",
+      "챌린지",
+      "다짐",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "반드시 목표를 이루고야 말겠다",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "I'm gonna arrest it (Nail the goal)",
+      "desc": "A playful challenge meme used to declare determination toward a goal in a rhythmic rhyme.",
+      "ex": "A: Good luck at the interview! B: Thanks, I'm gonna nail it!"
+    },
+    "ja": {
+      "slang": "逮捕しちゃうぞ（絶対叶えるぞ）",
+      "desc": "アイドル曲のチャレンジから派生し、目標や願いをリズムに乗せてコミカルに宣言するミーム。",
+      "ex": "A: 明日の面接頑張って！ B: うん、絶対合格で決めちゃうぞ！"
+    },
+    "vi": {
+      "slang": "Quyết tâm bắt gọn mục tiêu",
+      "desc": "Câu meme vui nhộn bắt nguồn từ thử thách nhảy, dùng để thể hiện quyết tâm đạt được điều gì đó.",
+      "ex": "A: Mai phỏng vấn tốt nhé! B: Ừ, nhất định sẽ tóm gọn kết quả đậu!"
+    },
+    "es": {
+      "slang": "¡Lo voy a atrapar! (Meta cumplida)",
+      "desc": "Frase rítmica derivada de retos virales para declarar determinación ante una meta.",
+      "ex": "A: ¡Suerte en la entrevista! B: ¡Voy a conseguir ese puesto sí o sí!"
+    },
+    "id_lang": {
+      "slang": "Bakal kutangkap! (Pasti berhasil)",
+      "desc": "Meme tantangan yang dipakai untuk menyatakan tekad meraih target secara jenaka.",
+      "ex": "A: Semangat interview besok! B: Siap, pasti lolos!"
+    },
+    "romanization": "chepohagesseo",
+    "phonetic_respelling": "cheh-poh-hah-geh-ssuh"
+  },
+  {
+    "id": 751,
+    "word": "돌잡이 때 내 심장 잡았나",
+    "pronunciation": "[돌자비 때 내 심장 자반나]",
+    "part_of_speech": "문장형 밈 / 주접",
+    "chosung": "ㄷㅈㅇㄸㄴㅅㅈㅈㅇㄴ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "상대방의 치명적인 매력이나 귀여움에 완전히 반해 심장을 저격당했을 때 쓰는 대표 주접 문장",
+    "origin": "전통 돌잡이 풍습을 아이돌·연예인 주접 댓글에 기발하게 접목한 스테디셀러 유머 멘트.",
+    "examples": [
+      "A: 강아지 새 사진 올렸는데 너무 귀엽다...\nB: 얘 돌잡이 때 내 심장 잡았나 봐, 미치겠네."
+    ],
+    "tags": [
+      "문장형밈",
+      "주접멘트",
+      "심쿵",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "너무 매력적이고 사랑스러워서 마음을 빼앗겼다",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Must have grabbed my heart at their first birthday",
+      "desc": "A witty fan compliment referencing the Korean 'doljabi' tradition, meaning someone stole your heart.",
+      "ex": "A: Look at this puppy photo! B: It must've grabbed my heart at its first birthday."
+    },
+    "ja": {
+      "slang": "1歳のトルジャビで私の心を掴んだのかな",
+      "desc": "韓国の伝統行事「トルジャビ（選び取り）」に例えて、相手に心を奪われたと褒める名作ミーム。",
+      "ex": "A: この子犬の写真かわいすぎ。 B: 1歳の選び取りで私のハートを掴んだに違いない。"
+    },
+    "vi": {
+      "slang": "Chắc hồi thôi nôi đã bốc trúng trái tim mình rồi",
+      "desc": "Câu khen hài hước mượn phong tục thôi nôi để nói ai đó quá đáng yêu khiến mình rung động.",
+      "ex": "A: Ảnh cún con dễ thương quá đi. B: Chắc hồi thôi nôi nó bốc trúng tim mình rồi!"
+    },
+    "es": {
+      "slang": "Seguro agarró mi corazón en su primer cumpleaños",
+      "desc": "Elogio ingenioso que usa la tradición coreana del primer cumpleaños para decir que robó tu corazón.",
+      "ex": "A: ¡Mira qué lindo! B: Seguro agarró mi corazón desde bebé."
+    },
+    "id_lang": {
+      "slang": "Pasti waktu ulang tahun pertama milihnya hatiku",
+      "desc": "Gombalan lucu yang meminjam tradisi ulang tahun pertama Korea untuk memuji pesona seseorang.",
+      "ex": "A: Lucu banget fotonya! B: Pasti waktu kecil milihnya hatiku nih."
+    },
+    "romanization": "doljabi ttae nae simjang jabanna",
+    "phonetic_respelling": "dohl-jah-bee ttae nae shim-jahng jah-bahn-nah"
+  },
+  {
+    "id": 752,
+    "word": "안냥~ 이거 제 이모지야~",
+    "pronunciation": "[안냥 이거 제 이모지야]",
+    "part_of_speech": "문장형 밈 / 말투",
+    "chosung": "ㅇㄴㅇㄱㅈㅇㅁㅈㅇ",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "반말과 존댓말이 오묘하게 섞인 특유의 톤과 제스처로 장난스럽게 자신을 소개하거나 어필하는 밈",
+    "origin": "SNS 및 AI 패러디 영상에서 머리를 쓸어 넘기는 동작과 함께 밈화되며 숏폼 대유행을 탄 말투.",
+    "examples": [
+      "A: 새로 바꾼 프로필 사진 어때?\nB: 안냥~ 이거 제 이모지야~ 찰떡이네!"
+    ],
+    "tags": [
+      "문장형밈",
+      "숏폼말투",
+      "패러디",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "안녕, 이게 나를 상징하는 이모지야(장난스러운 인사)",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "Hii~ this is my emoji~",
+      "desc": "A playful viral catchphrase mixing casual and polite tones with a hair-flip gesture.",
+      "ex": "A: How's my new profile pic? B: Hii~ this is my emoji~"
+    },
+    "ja": {
+      "slang": "あんにゃん〜これ私の絵文字だよ〜",
+      "desc": "タメ口と敬語が絶妙に混ざったクセになるトーンで自己紹介するショート動画発のミーム。",
+      "ex": "A: 新しいアイコンどう？ B: あんにゃん〜これ私の絵文字だよ〜って感じ！"
+    },
+    "vi": {
+      "slang": "Xin chào~ đây là emoji của mình nha~",
+      "desc": "Câu nói viral pha trộn giữa giọng điệu thân mật và lịch sự cực kỳ lầy lội trên mạng xã hội.",
+      "ex": "A: Ảnh đại diện mới sao nè? B: Xin chào~ đây là emoji của mình nha~ hợp quá!"
+    },
+    "es": {
+      "slang": "Holaa~ este es mi emoji~",
+      "desc": "Frase viral juguetona que mezcla tonos informales y formales al presentarse.",
+      "ex": "A: ¿Qué tal mi foto? B: Holaa~ ¡este es mi emoji~!"
+    },
+    "id_lang": {
+      "slang": "Haloo~ ini emoji aku yaa~",
+      "desc": "Gaya bicara viral di video pendek yang memadukan nada santai dan sopan secara jenaka.",
+      "ex": "A: Foto profil baruku gimana? B: Haloo~ ini emoji aku yaa~ cocok banget!"
+    },
+    "romanization": "annyang~ igeo je imojiya~",
+    "phonetic_respelling": "ahn-nyahng ee-guh jeh ee-mo-jee-yah"
+  },
+  {
+    "id": 753,
+    "word": "That's red red / Green green",
+    "pronunciation": "[댓츠 레드 레드 / 그린 그린]",
+    "part_of_speech": "문장형 밈 / 리액션",
+    "chosung": "THATSREDREDGREENGREEN",
+    "era": "shorts",
+    "era_name": "3. ⚡ 요즘 1020 밈 (쇼츠/릴스/틱톡)",
+    "era_period": "2025~2026",
+    "generation": "Z세대 & 알파세대",
+    "short_def": "답답하고 부정적인 상황에는 'Red red', 마음에 들고 긍정적인 상황에는 'Green green'으로 평가하는 밈",
+    "origin": "유행한 노래 가사와 숏폼 리액션 포맷에서 유래해 일상 선택지를 신호등 색깔로 유쾌하게 평하는 표현.",
+    "examples": [
+      "A: 밤늦게 야식 시키기는 That's red red, 내일 아침 산책은 Green green!"
+    ],
+    "tags": [
+      "문장형밈",
+      "신호등밈",
+      "릴스밈",
+      "shorts",
+      "말쌈사전"
+    ],
+    "likes": 120,
+    "dislikes": 0,
+    "toxicity_level": 0,
+    "standard_korean_mapping": "그건 별로(적신호)고, 이건 좋다(청신호)",
+    "trend_status": "HOT",
+    "en": {
+      "slang": "That's red red / Green green",
+      "desc": "A viral reaction format labeling bad/questionable choices as 'red red' and good ones as 'green green'.",
+      "ex": "A: Late night snacks? That's red red. Morning walk? Green green!"
+    },
+    "ja": {
+      "slang": "それはレッドレッド / グリーン・グリーン",
+      "desc": "ダメな選択には「レッド」、良い選択には「グリーン」と信号機のように判定するミーム。",
+      "ex": "A: 深夜の夜食はレッドレッド、朝の散歩はグリーングリーン！"
+    },
+    "vi": {
+      "slang": "Đấy là đèn đỏ / Còn đây là đèn xanh",
+      "desc": "Kiểu phản ứng viral chấm điểm lựa chọn tệ là 'red red' và lựa chọn tốt là 'green green'.",
+      "ex": "A: Ăn khuya là red red, đi dạo sáng mai là green green!"
+    },
+    "es": {
+      "slang": "Eso es rojo rojo / Verde verde",
+      "desc": "Formato viral para calificar malas ideas como rojo y buenas ideas como verde.",
+      "ex": "A: ¿Comer de madrugada? Rojo rojo. ¿Caminar en la mañana? Verde verde."
+    },
+    "id_lang": {
+      "slang": "Itu lampu merah / Ini lampu hijau",
+      "desc": "Format reaksi viral untuk menilai pilihan buruk sebagai 'red red' dan pilihan bagus sebagai 'green green'.",
+      "ex": "A: Ngemil tengah malam itu red red, jalan pagi green green!"
+    },
+    "romanization": "That's red red / Green green",
+    "phonetic_respelling": "daets reh-deu reh-deu / geu-reen geu-reen"
   }
 ];
